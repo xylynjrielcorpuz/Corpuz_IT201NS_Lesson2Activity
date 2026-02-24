@@ -1,0 +1,2157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 11</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pictureBox1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="pictureBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pictureBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Name" xml:space="preserve">
+    <value>pictureBox1</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
+    <value>80</value>
+  </data>
+  <data name="pbPicture.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pbPicture.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 27</value>
+  </data>
+  <data name="pbPicture.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="pbPicture.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 190</value>
+  </data>
+  <data name="pbPicture.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pbPicture.Name" xml:space="preserve">
+    <value>pbPicture</value>
+  </data>
+  <data name="&gt;&gt;pbPicture.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pbPicture.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pbPicture.ZOrder" xml:space="preserve">
+    <value>79</value>
+  </data>
+  <data name="btnBrowse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>99, 232</value>
+  </data>
+  <data name="btnBrowse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="btnBrowse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 31</value>
+  </data>
+  <data name="btnBrowse.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="btnBrowse.Text" xml:space="preserve">
+    <value>Browse</value>
+  </data>
+  <data name="&gt;&gt;btnBrowse.Name" xml:space="preserve">
+    <value>btnBrowse</value>
+  </data>
+  <data name="&gt;&gt;btnBrowse.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnBrowse.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnBrowse.ZOrder" xml:space="preserve">
+    <value>78</value>
+  </data>
+  <data name="lblStudentName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblStudentName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 25</value>
+  </data>
+  <data name="lblStudentName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 20</value>
+  </data>
+  <data name="lblStudentName.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblStudentName.Text" xml:space="preserve">
+    <value>Student Name:</value>
+  </data>
+  <data name="&gt;&gt;lblStudentName.Name" xml:space="preserve">
+    <value>lblStudentName</value>
+  </data>
+  <data name="&gt;&gt;lblStudentName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblStudentName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblStudentName.ZOrder" xml:space="preserve">
+    <value>77</value>
+  </data>
+  <data name="lblPrograms.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPrograms.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 66</value>
+  </data>
+  <data name="lblPrograms.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 20</value>
+  </data>
+  <data name="lblPrograms.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lblPrograms.Text" xml:space="preserve">
+    <value>Programs:</value>
+  </data>
+  <data name="&gt;&gt;lblPrograms.Name" xml:space="preserve">
+    <value>lblPrograms</value>
+  </data>
+  <data name="&gt;&gt;lblPrograms.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblPrograms.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblPrograms.ZOrder" xml:space="preserve">
+    <value>76</value>
+  </data>
+  <data name="lblStudentNumber.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblStudentNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 107</value>
+  </data>
+  <data name="lblStudentNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>135, 20</value>
+  </data>
+  <data name="lblStudentNumber.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lblStudentNumber.Text" xml:space="preserve">
+    <value>Student Number:</value>
+  </data>
+  <data name="&gt;&gt;lblStudentNumber.Name" xml:space="preserve">
+    <value>lblStudentNumber</value>
+  </data>
+  <data name="&gt;&gt;lblStudentNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblStudentNumber.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblStudentNumber.ZOrder" xml:space="preserve">
+    <value>75</value>
+  </data>
+  <data name="lblYearLevel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblYearLevel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 148</value>
+  </data>
+  <data name="lblYearLevel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 20</value>
+  </data>
+  <data name="lblYearLevel.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lblYearLevel.Text" xml:space="preserve">
+    <value>Year Level:</value>
+  </data>
+  <data name="&gt;&gt;lblYearLevel.Name" xml:space="preserve">
+    <value>lblYearLevel</value>
+  </data>
+  <data name="&gt;&gt;lblYearLevel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblYearLevel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblYearLevel.ZOrder" xml:space="preserve">
+    <value>74</value>
+  </data>
+  <data name="lblDateEnrolled.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDateEnrolled.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 189</value>
+  </data>
+  <data name="lblDateEnrolled.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 20</value>
+  </data>
+  <data name="lblDateEnrolled.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lblDateEnrolled.Text" xml:space="preserve">
+    <value>Date Enrolled:</value>
+  </data>
+  <data name="&gt;&gt;lblDateEnrolled.Name" xml:space="preserve">
+    <value>lblDateEnrolled</value>
+  </data>
+  <data name="&gt;&gt;lblDateEnrolled.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblDateEnrolled.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblDateEnrolled.ZOrder" xml:space="preserve">
+    <value>73</value>
+  </data>
+  <data name="lblScholar.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblScholar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>298, 230</value>
+  </data>
+  <data name="lblScholar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 20</value>
+  </data>
+  <data name="lblScholar.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="lblScholar.Text" xml:space="preserve">
+    <value>Scholar:</value>
+  </data>
+  <data name="&gt;&gt;lblScholar.Name" xml:space="preserve">
+    <value>lblScholar</value>
+  </data>
+  <data name="&gt;&gt;lblScholar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblScholar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblScholar.ZOrder" xml:space="preserve">
+    <value>72</value>
+  </data>
+  <data name="txtStudentName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 23</value>
+  </data>
+  <data name="txtStudentName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>395, 27</value>
+  </data>
+  <data name="txtStudentName.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;txtStudentName.Name" xml:space="preserve">
+    <value>txtStudentName</value>
+  </data>
+  <data name="&gt;&gt;txtStudentName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtStudentName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtStudentName.ZOrder" xml:space="preserve">
+    <value>71</value>
+  </data>
+  <data name="txtScholar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 228</value>
+  </data>
+  <data name="txtScholar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>394, 27</value>
+  </data>
+  <data name="txtScholar.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;txtScholar.Name" xml:space="preserve">
+    <value>txtScholar</value>
+  </data>
+  <data name="&gt;&gt;txtScholar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtScholar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtScholar.ZOrder" xml:space="preserve">
+    <value>70</value>
+  </data>
+  <data name="txtStudentNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 105</value>
+  </data>
+  <data name="txtStudentNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>395, 27</value>
+  </data>
+  <data name="txtStudentNo.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;txtStudentNo.Name" xml:space="preserve">
+    <value>txtStudentNo</value>
+  </data>
+  <data name="&gt;&gt;txtStudentNo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtStudentNo.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtStudentNo.ZOrder" xml:space="preserve">
+    <value>69</value>
+  </data>
+  <data name="txtYearLevel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 146</value>
+  </data>
+  <data name="txtYearLevel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 27</value>
+  </data>
+  <data name="txtYearLevel.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;txtYearLevel.Name" xml:space="preserve">
+    <value>txtYearLevel</value>
+  </data>
+  <data name="&gt;&gt;txtYearLevel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtYearLevel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtYearLevel.ZOrder" xml:space="preserve">
+    <value>68</value>
+  </data>
+  <data name="cboPrograms.Items" xml:space="preserve">
+    <value>Bachelor of Science in Architecture </value>
+  </data>
+  <data name="cboPrograms.Items1" xml:space="preserve">
+    <value>Bachelor of Science in Aeronautical Engineering</value>
+  </data>
+  <data name="cboPrograms.Items2" xml:space="preserve">
+    <value>Bachelor of Science in Civil Engineering</value>
+  </data>
+  <data name="cboPrograms.Items3" xml:space="preserve">
+    <value>Bachelor of Science in Computer Engineering </value>
+  </data>
+  <data name="cboPrograms.Items4" xml:space="preserve">
+    <value>Bachelor of Science in Electronics Engineering </value>
+  </data>
+  <data name="cboPrograms.Items5" xml:space="preserve">
+    <value>Bachelor of Science in Electrical Engineering </value>
+  </data>
+  <data name="cboPrograms.Items6" xml:space="preserve">
+    <value>Bachelor of Science in Industrial Engineering </value>
+  </data>
+  <data name="cboPrograms.Items7" xml:space="preserve">
+    <value>Bachelor of Science in Mechanical Engineering </value>
+  </data>
+  <data name="cboPrograms.Items8" xml:space="preserve">
+    <value>Bachelor of Engineering Technology</value>
+  </data>
+  <data name="cboPrograms.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 63</value>
+  </data>
+  <data name="cboPrograms.Size" type="System.Drawing.Size, System.Drawing">
+    <value>395, 28</value>
+  </data>
+  <data name="cboPrograms.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;cboPrograms.Name" xml:space="preserve">
+    <value>cboPrograms</value>
+  </data>
+  <data name="&gt;&gt;cboPrograms.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cboPrograms.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;cboPrograms.ZOrder" xml:space="preserve">
+    <value>67</value>
+  </data>
+  <data name="dtpDateEnrolled.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 189</value>
+  </data>
+  <data name="dtpDateEnrolled.Size" type="System.Drawing.Size, System.Drawing">
+    <value>394, 27</value>
+  </data>
+  <data name="dtpDateEnrolled.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;dtpDateEnrolled.Name" xml:space="preserve">
+    <value>dtpDateEnrolled</value>
+  </data>
+  <data name="&gt;&gt;dtpDateEnrolled.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dtpDateEnrolled.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;dtpDateEnrolled.ZOrder" xml:space="preserve">
+    <value>66</value>
+  </data>
+  <data name="btnSubmit.Location" type="System.Drawing.Point, System.Drawing">
+    <value>890, 27</value>
+  </data>
+  <data name="btnSubmit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>172, 49</value>
+  </data>
+  <data name="btnSubmit.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="btnSubmit.Text" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="&gt;&gt;btnSubmit.Name" xml:space="preserve">
+    <value>btnSubmit</value>
+  </data>
+  <data name="&gt;&gt;btnSubmit.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSubmit.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnSubmit.ZOrder" xml:space="preserve">
+    <value>65</value>
+  </data>
+  <data name="btnNewCancel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>890, 93</value>
+  </data>
+  <data name="btnNewCancel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>172, 49</value>
+  </data>
+  <data name="btnNewCancel.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="btnNewCancel.Text" xml:space="preserve">
+    <value>New / Cancel</value>
+  </data>
+  <data name="&gt;&gt;btnNewCancel.Name" xml:space="preserve">
+    <value>btnNewCancel</value>
+  </data>
+  <data name="&gt;&gt;btnNewCancel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnNewCancel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnNewCancel.ZOrder" xml:space="preserve">
+    <value>64</value>
+  </data>
+  <data name="lblCourseNo.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCourseNo.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 294</value>
+  </data>
+  <data name="lblCourseNo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>132, 20</value>
+  </data>
+  <data name="lblCourseNo.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="lblCourseNo.Text" xml:space="preserve">
+    <value>Course Number:</value>
+  </data>
+  <data name="&gt;&gt;lblCourseNo.Name" xml:space="preserve">
+    <value>lblCourseNo</value>
+  </data>
+  <data name="&gt;&gt;lblCourseNo.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCourseNo.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCourseNo.ZOrder" xml:space="preserve">
+    <value>63</value>
+  </data>
+  <data name="lblCourseCode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCourseCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 334</value>
+  </data>
+  <data name="lblCourseCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 20</value>
+  </data>
+  <data name="lblCourseCode.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="lblCourseCode.Text" xml:space="preserve">
+    <value>Course Code:</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCode.Name" xml:space="preserve">
+    <value>lblCourseCode</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCode.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCode.ZOrder" xml:space="preserve">
+    <value>62</value>
+  </data>
+  <data name="lblCourseDesc.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCourseDesc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 374</value>
+  </data>
+  <data name="lblCourseDesc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 20</value>
+  </data>
+  <data name="lblCourseDesc.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="lblCourseDesc.Text" xml:space="preserve">
+    <value>Course Desc.:</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDesc.Name" xml:space="preserve">
+    <value>lblCourseDesc</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDesc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDesc.ZOrder" xml:space="preserve">
+    <value>61</value>
+  </data>
+  <data name="lblUnitLecture.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblUnitLecture.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 414</value>
+  </data>
+  <data name="lblUnitLecture.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 20</value>
+  </data>
+  <data name="lblUnitLecture.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lblUnitLecture.Text" xml:space="preserve">
+    <value>Unit Lecture:</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecture.Name" xml:space="preserve">
+    <value>lblUnitLecture</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecture.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecture.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecture.ZOrder" xml:space="preserve">
+    <value>60</value>
+  </data>
+  <data name="lblUnitLab.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblUnitLab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 454</value>
+  </data>
+  <data name="lblUnitLab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 20</value>
+  </data>
+  <data name="lblUnitLab.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="lblUnitLab.Text" xml:space="preserve">
+    <value>Unit Laboratory:</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLab.Name" xml:space="preserve">
+    <value>lblUnitLab</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLab.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLab.ZOrder" xml:space="preserve">
+    <value>59</value>
+  </data>
+  <data name="lblTime.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 494</value>
+  </data>
+  <data name="lblTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 20</value>
+  </data>
+  <data name="lblTime.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="lblTime.Text" xml:space="preserve">
+    <value>Time:</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Name" xml:space="preserve">
+    <value>lblTime</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTime.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTime.ZOrder" xml:space="preserve">
+    <value>58</value>
+  </data>
+  <data name="lblDay.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDay.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 534</value>
+  </data>
+  <data name="lblDay.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 20</value>
+  </data>
+  <data name="lblDay.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="lblDay.Text" xml:space="preserve">
+    <value>Day:</value>
+  </data>
+  <data name="&gt;&gt;lblDay.Name" xml:space="preserve">
+    <value>lblDay</value>
+  </data>
+  <data name="&gt;&gt;lblDay.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblDay.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblDay.ZOrder" xml:space="preserve">
+    <value>57</value>
+  </data>
+  <data name="lblCiscoLabFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCiscoLabFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 474</value>
+  </data>
+  <data name="lblCiscoLabFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 20</value>
+  </data>
+  <data name="lblCiscoLabFee.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="lblCiscoLabFee.Text" xml:space="preserve">
+    <value>Cisco Lab. Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblCiscoLabFee.Name" xml:space="preserve">
+    <value>lblCiscoLabFee</value>
+  </data>
+  <data name="&gt;&gt;lblCiscoLabFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCiscoLabFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCiscoLabFee.ZOrder" xml:space="preserve">
+    <value>51</value>
+  </data>
+  <data name="lblTotalMiscFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTotalMiscFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 434</value>
+  </data>
+  <data name="lblTotalMiscFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>196, 20</value>
+  </data>
+  <data name="lblTotalMiscFee.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="lblTotalMiscFee.Text" xml:space="preserve">
+    <value>Total Miscellaneous Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblTotalMiscFee.Name" xml:space="preserve">
+    <value>lblTotalMiscFee</value>
+  </data>
+  <data name="&gt;&gt;lblTotalMiscFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotalMiscFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTotalMiscFee.ZOrder" xml:space="preserve">
+    <value>52</value>
+  </data>
+  <data name="lblTotalTuitionFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTotalTuitionFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 394</value>
+  </data>
+  <data name="lblTotalTuitionFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>139, 20</value>
+  </data>
+  <data name="lblTotalTuitionFee.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="lblTotalTuitionFee.Text" xml:space="preserve">
+    <value>Total Tuition Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionFee.Name" xml:space="preserve">
+    <value>lblTotalTuitionFee</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionFee.ZOrder" xml:space="preserve">
+    <value>53</value>
+  </data>
+  <data name="lblLaboratoryFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblLaboratoryFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 354</value>
+  </data>
+  <data name="lblLaboratoryFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 20</value>
+  </data>
+  <data name="lblLaboratoryFee.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="lblLaboratoryFee.Text" xml:space="preserve">
+    <value>Laboratory Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblLaboratoryFee.Name" xml:space="preserve">
+    <value>lblLaboratoryFee</value>
+  </data>
+  <data name="&gt;&gt;lblLaboratoryFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblLaboratoryFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblLaboratoryFee.ZOrder" xml:space="preserve">
+    <value>54</value>
+  </data>
+  <data name="lblTotalUnits.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTotalUnits.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 314</value>
+  </data>
+  <data name="lblTotalUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>178, 20</value>
+  </data>
+  <data name="lblTotalUnits.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="lblTotalUnits.Text" xml:space="preserve">
+    <value>Total Number of Units:</value>
+  </data>
+  <data name="&gt;&gt;lblTotalUnits.Name" xml:space="preserve">
+    <value>lblTotalUnits</value>
+  </data>
+  <data name="&gt;&gt;lblTotalUnits.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotalUnits.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTotalUnits.ZOrder" xml:space="preserve">
+    <value>55</value>
+  </data>
+  <data name="lblCreditUnits.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCreditUnits.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 274</value>
+  </data>
+  <data name="lblCreditUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 20</value>
+  </data>
+  <data name="lblCreditUnits.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="lblCreditUnits.Text" xml:space="preserve">
+    <value>Credit Units:</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnits.Name" xml:space="preserve">
+    <value>lblCreditUnits</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnits.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnits.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnits.ZOrder" xml:space="preserve">
+    <value>56</value>
+  </data>
+  <data name="lblTotalTuitionAndFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTotalTuitionAndFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 554</value>
+  </data>
+  <data name="lblTotalTuitionAndFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>171, 20</value>
+  </data>
+  <data name="lblTotalTuitionAndFee.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="lblTotalTuitionAndFee.Text" xml:space="preserve">
+    <value>Total Tuition and Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionAndFee.Name" xml:space="preserve">
+    <value>lblTotalTuitionAndFee</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionAndFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionAndFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTotalTuitionAndFee.ZOrder" xml:space="preserve">
+    <value>49</value>
+  </data>
+  <data name="txtCreditUnits.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 272</value>
+  </data>
+  <data name="txtCreditUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtCreditUnits.TabIndex" type="System.Int32, mscorlib">
+    <value>32</value>
+  </data>
+  <data name="&gt;&gt;txtCreditUnits.Name" xml:space="preserve">
+    <value>txtCreditUnits</value>
+  </data>
+  <data name="&gt;&gt;txtCreditUnits.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCreditUnits.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCreditUnits.ZOrder" xml:space="preserve">
+    <value>48</value>
+  </data>
+  <data name="txtCourseNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 292</value>
+  </data>
+  <data name="txtCourseNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtCourseNumber.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;txtCourseNumber.Name" xml:space="preserve">
+    <value>txtCourseNumber</value>
+  </data>
+  <data name="&gt;&gt;txtCourseNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCourseNumber.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCourseNumber.ZOrder" xml:space="preserve">
+    <value>47</value>
+  </data>
+  <data name="txtCourseCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 332</value>
+  </data>
+  <data name="txtCourseCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtCourseCode.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;txtCourseCode.Name" xml:space="preserve">
+    <value>txtCourseCode</value>
+  </data>
+  <data name="&gt;&gt;txtCourseCode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCourseCode.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCourseCode.ZOrder" xml:space="preserve">
+    <value>46</value>
+  </data>
+  <data name="txtCourseDesc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 372</value>
+  </data>
+  <data name="txtCourseDesc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtCourseDesc.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;txtCourseDesc.Name" xml:space="preserve">
+    <value>txtCourseDesc</value>
+  </data>
+  <data name="&gt;&gt;txtCourseDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCourseDesc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCourseDesc.ZOrder" xml:space="preserve">
+    <value>45</value>
+  </data>
+  <data name="txtUnitLecture.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 412</value>
+  </data>
+  <data name="txtUnitLecture.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtUnitLecture.TabIndex" type="System.Int32, mscorlib">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLecture.Name" xml:space="preserve">
+    <value>txtUnitLecture</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLecture.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLecture.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLecture.ZOrder" xml:space="preserve">
+    <value>44</value>
+  </data>
+  <data name="txtUnitLab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 452</value>
+  </data>
+  <data name="txtUnitLab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtUnitLab.TabIndex" type="System.Int32, mscorlib">
+    <value>37</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLab.Name" xml:space="preserve">
+    <value>txtUnitLab</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLab.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtUnitLab.ZOrder" xml:space="preserve">
+    <value>43</value>
+  </data>
+  <data name="txtTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 492</value>
+  </data>
+  <data name="txtTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtTime.TabIndex" type="System.Int32, mscorlib">
+    <value>38</value>
+  </data>
+  <data name="&gt;&gt;txtTime.Name" xml:space="preserve">
+    <value>txtTime</value>
+  </data>
+  <data name="&gt;&gt;txtTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTime.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTime.ZOrder" xml:space="preserve">
+    <value>42</value>
+  </data>
+  <data name="txtDay.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 532</value>
+  </data>
+  <data name="txtDay.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtDay.TabIndex" type="System.Int32, mscorlib">
+    <value>39</value>
+  </data>
+  <data name="&gt;&gt;txtDay.Name" xml:space="preserve">
+    <value>txtDay</value>
+  </data>
+  <data name="&gt;&gt;txtDay.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtDay.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtDay.ZOrder" xml:space="preserve">
+    <value>41</value>
+  </data>
+  <data name="txtTotalUnits.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 312</value>
+  </data>
+  <data name="txtTotalUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtTotalUnits.TabIndex" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnits.Name" xml:space="preserve">
+    <value>txtTotalUnits</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnits.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnits.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnits.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <data name="txtLaboratoryFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 352</value>
+  </data>
+  <data name="txtLaboratoryFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtLaboratoryFee.TabIndex" type="System.Int32, mscorlib">
+    <value>41</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFee.Name" xml:space="preserve">
+    <value>txtLaboratoryFee</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFee.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="txtTotalTuitionFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 392</value>
+  </data>
+  <data name="txtTotalTuitionFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtTotalTuitionFee.TabIndex" type="System.Int32, mscorlib">
+    <value>42</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionFee.Name" xml:space="preserve">
+    <value>txtTotalTuitionFee</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionFee.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <data name="txtTotalMiscFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 432</value>
+  </data>
+  <data name="txtTotalMiscFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtTotalMiscFee.TabIndex" type="System.Int32, mscorlib">
+    <value>43</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFee.Name" xml:space="preserve">
+    <value>txtTotalMiscFee</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFee.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="txtCiscoLabFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 472</value>
+  </data>
+  <data name="txtCiscoLabFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtCiscoLabFee.TabIndex" type="System.Int32, mscorlib">
+    <value>44</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFee.Name" xml:space="preserve">
+    <value>txtCiscoLabFee</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFee.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="txtExamBookletFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 512</value>
+  </data>
+  <data name="txtExamBookletFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtExamBookletFee.TabIndex" type="System.Int32, mscorlib">
+    <value>45</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFee.Name" xml:space="preserve">
+    <value>txtExamBookletFee</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFee.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="txtTotalTuitionAndFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>738, 552</value>
+  </data>
+  <data name="txtTotalTuitionAndFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 27</value>
+  </data>
+  <data name="txtTotalTuitionAndFee.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFee.Name" xml:space="preserve">
+    <value>txtTotalTuitionAndFee</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFee.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="lstNumber.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>19, 627</value>
+  </data>
+  <data name="lstNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 164</value>
+  </data>
+  <data name="lstNumber.TabIndex" type="System.Int32, mscorlib">
+    <value>47</value>
+  </data>
+  <data name="&gt;&gt;lstNumber.Name" xml:space="preserve">
+    <value>lstNumber</value>
+  </data>
+  <data name="&gt;&gt;lstNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstNumber.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstNumber.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="lstCourseCode.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstCourseCode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>63, 627</value>
+  </data>
+  <data name="lstCourseCode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 164</value>
+  </data>
+  <data name="lstCourseCode.TabIndex" type="System.Int32, mscorlib">
+    <value>48</value>
+  </data>
+  <data name="&gt;&gt;lstCourseCode.Name" xml:space="preserve">
+    <value>lstCourseCode</value>
+  </data>
+  <data name="&gt;&gt;lstCourseCode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstCourseCode.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstCourseCode.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="lstCourseDesc.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstCourseDesc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>208, 627</value>
+  </data>
+  <data name="lstCourseDesc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 164</value>
+  </data>
+  <data name="lstCourseDesc.TabIndex" type="System.Int32, mscorlib">
+    <value>49</value>
+  </data>
+  <data name="&gt;&gt;lstCourseDesc.Name" xml:space="preserve">
+    <value>lstCourseDesc</value>
+  </data>
+  <data name="&gt;&gt;lstCourseDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstCourseDesc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstCourseDesc.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="lstUnitLec.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstUnitLec.Location" type="System.Drawing.Point, System.Drawing">
+    <value>475, 627</value>
+  </data>
+  <data name="lstUnitLec.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 164</value>
+  </data>
+  <data name="lstUnitLec.TabIndex" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLec.Name" xml:space="preserve">
+    <value>lstUnitLec</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLec.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLec.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLec.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="lstUnitLab.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstUnitLab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>581, 627</value>
+  </data>
+  <data name="lstUnitLab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 164</value>
+  </data>
+  <data name="lstUnitLab.TabIndex" type="System.Int32, mscorlib">
+    <value>51</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLab.Name" xml:space="preserve">
+    <value>lstUnitLab</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLab.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstUnitLab.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="lstCreditUnits.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstCreditUnits.Location" type="System.Drawing.Point, System.Drawing">
+    <value>677, 627</value>
+  </data>
+  <data name="lstCreditUnits.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 164</value>
+  </data>
+  <data name="lstCreditUnits.TabIndex" type="System.Int32, mscorlib">
+    <value>52</value>
+  </data>
+  <data name="&gt;&gt;lstCreditUnits.Name" xml:space="preserve">
+    <value>lstCreditUnits</value>
+  </data>
+  <data name="&gt;&gt;lstCreditUnits.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstCreditUnits.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstCreditUnits.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="lstTime.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>804, 627</value>
+  </data>
+  <data name="lstTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 164</value>
+  </data>
+  <data name="lstTime.TabIndex" type="System.Int32, mscorlib">
+    <value>53</value>
+  </data>
+  <data name="&gt;&gt;lstTime.Name" xml:space="preserve">
+    <value>lstTime</value>
+  </data>
+  <data name="&gt;&gt;lstTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstTime.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstTime.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="lstDay.ItemHeight" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lstDay.Location" type="System.Drawing.Point, System.Drawing">
+    <value>931, 627</value>
+  </data>
+  <data name="lstDay.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 164</value>
+  </data>
+  <data name="lstDay.TabIndex" type="System.Int32, mscorlib">
+    <value>54</value>
+  </data>
+  <data name="&gt;&gt;lstDay.Name" xml:space="preserve">
+    <value>lstDay</value>
+  </data>
+  <data name="&gt;&gt;lstDay.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstDay.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lstDay.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="lblNumberLst.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNumberLst.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 604</value>
+  </data>
+  <data name="lblNumberLst.Size" type="System.Drawing.Size, System.Drawing">
+    <value>18, 20</value>
+  </data>
+  <data name="lblNumberLst.TabIndex" type="System.Int32, mscorlib">
+    <value>55</value>
+  </data>
+  <data name="lblNumberLst.Text" xml:space="preserve">
+    <value>#</value>
+  </data>
+  <data name="&gt;&gt;lblNumberLst.Name" xml:space="preserve">
+    <value>lblNumberLst</value>
+  </data>
+  <data name="&gt;&gt;lblNumberLst.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblNumberLst.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblNumberLst.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="lblCourseCodeList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCourseCodeList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>59, 604</value>
+  </data>
+  <data name="lblCourseCodeList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 20</value>
+  </data>
+  <data name="lblCourseCodeList.TabIndex" type="System.Int32, mscorlib">
+    <value>56</value>
+  </data>
+  <data name="lblCourseCodeList.Text" xml:space="preserve">
+    <value>Course Code:</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCodeList.Name" xml:space="preserve">
+    <value>lblCourseCodeList</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCodeList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCodeList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCourseCodeList.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="lblCourseDescList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCourseDescList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>204, 604</value>
+  </data>
+  <data name="lblCourseDescList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 20</value>
+  </data>
+  <data name="lblCourseDescList.TabIndex" type="System.Int32, mscorlib">
+    <value>57</value>
+  </data>
+  <data name="lblCourseDescList.Text" xml:space="preserve">
+    <value>Course Desc.:</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDescList.Name" xml:space="preserve">
+    <value>lblCourseDescList</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDescList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDescList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCourseDescList.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="lblUnitLecList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblUnitLecList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>471, 604</value>
+  </data>
+  <data name="lblUnitLecList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 20</value>
+  </data>
+  <data name="lblUnitLecList.TabIndex" type="System.Int32, mscorlib">
+    <value>58</value>
+  </data>
+  <data name="lblUnitLecList.Text" xml:space="preserve">
+    <value>Unit Lec.:</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecList.Name" xml:space="preserve">
+    <value>lblUnitLecList</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLecList.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="lblUnitLabList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblUnitLabList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>580, 604</value>
+  </data>
+  <data name="lblUnitLabList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 20</value>
+  </data>
+  <data name="lblUnitLabList.TabIndex" type="System.Int32, mscorlib">
+    <value>59</value>
+  </data>
+  <data name="lblUnitLabList.Text" xml:space="preserve">
+    <value>Unit Lab.:</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLabList.Name" xml:space="preserve">
+    <value>lblUnitLabList</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLabList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLabList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblUnitLabList.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="lblCreditUnitsList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCreditUnitsList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>673, 604</value>
+  </data>
+  <data name="lblCreditUnitsList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 20</value>
+  </data>
+  <data name="lblCreditUnitsList.TabIndex" type="System.Int32, mscorlib">
+    <value>60</value>
+  </data>
+  <data name="lblCreditUnitsList.Text" xml:space="preserve">
+    <value>Credit Units:</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnitsList.Name" xml:space="preserve">
+    <value>lblCreditUnitsList</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnitsList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnitsList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblCreditUnitsList.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="lblTimeList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTimeList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>800, 604</value>
+  </data>
+  <data name="lblTimeList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 20</value>
+  </data>
+  <data name="lblTimeList.TabIndex" type="System.Int32, mscorlib">
+    <value>61</value>
+  </data>
+  <data name="lblTimeList.Text" xml:space="preserve">
+    <value>Time:</value>
+  </data>
+  <data name="&gt;&gt;lblTimeList.Name" xml:space="preserve">
+    <value>lblTimeList</value>
+  </data>
+  <data name="&gt;&gt;lblTimeList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTimeList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblTimeList.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="lblDayList.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDayList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>927, 604</value>
+  </data>
+  <data name="lblDayList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 20</value>
+  </data>
+  <data name="lblDayList.TabIndex" type="System.Int32, mscorlib">
+    <value>62</value>
+  </data>
+  <data name="lblDayList.Text" xml:space="preserve">
+    <value>Day:</value>
+  </data>
+  <data name="&gt;&gt;lblDayList.Name" xml:space="preserve">
+    <value>lblDayList</value>
+  </data>
+  <data name="&gt;&gt;lblDayList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblDayList.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblDayList.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 810</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>139, 20</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>63</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Total Tuition Fee:</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="label2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 842</value>
+  </data>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>196, 20</value>
+  </data>
+  <data name="label2.TabIndex" type="System.Int32, mscorlib">
+    <value>64</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Total Miscellaneous Fee:</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="label3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 875</value>
+  </data>
+  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>154, 20</value>
+  </data>
+  <data name="label3.TabIndex" type="System.Int32, mscorlib">
+    <value>65</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Other School Fees:</value>
+  </data>
+  <data name="&gt;&gt;label3.Name" xml:space="preserve">
+    <value>label3</value>
+  </data>
+  <data name="&gt;&gt;label3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="label4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 908</value>
+  </data>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>205, 20</value>
+  </data>
+  <data name="label4.TabIndex" type="System.Int32, mscorlib">
+    <value>66</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Computer Laboratory Fee:</value>
+  </data>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
+  </data>
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="label5.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 945</value>
+  </data>
+  <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 20</value>
+  </data>
+  <data name="label5.TabIndex" type="System.Int32, mscorlib">
+    <value>67</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Cisco Lab. Fee:</value>
+  </data>
+  <data name="&gt;&gt;label5.Name" xml:space="preserve">
+    <value>label5</value>
+  </data>
+  <data name="&gt;&gt;label5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label5.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="label6.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 985</value>
+  </data>
+  <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 20</value>
+  </data>
+  <data name="label6.TabIndex" type="System.Int32, mscorlib">
+    <value>68</value>
+  </data>
+  <data name="&gt;&gt;label6.Name" xml:space="preserve">
+    <value>label6</value>
+  </data>
+  <data name="&gt;&gt;label6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label6.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="label7.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 1012</value>
+  </data>
+  <data name="label7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>196, 20</value>
+  </data>
+  <data name="label7.TabIndex" type="System.Int32, mscorlib">
+    <value>69</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Total Other School Fees:</value>
+  </data>
+  <data name="&gt;&gt;label7.Name" xml:space="preserve">
+    <value>label7</value>
+  </data>
+  <data name="&gt;&gt;label7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label7.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label7.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="lblExamBookletFee.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblExamBookletFee.Location" type="System.Drawing.Point, System.Drawing">
+    <value>531, 514</value>
+  </data>
+  <data name="lblExamBookletFee.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="lblExamBookletFee.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="lblExamBookletFee.Text" xml:space="preserve">
+    <value>Exam Booklet Fee:</value>
+  </data>
+  <data name="&gt;&gt;lblExamBookletFee.Name" xml:space="preserve">
+    <value>lblExamBookletFee</value>
+  </data>
+  <data name="&gt;&gt;lblExamBookletFee.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblExamBookletFee.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lblExamBookletFee.ZOrder" xml:space="preserve">
+    <value>50</value>
+  </data>
+  <data name="label8.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 980</value>
+  </data>
+  <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="label8.TabIndex" type="System.Int32, mscorlib">
+    <value>70</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Exam Booklet Fee:</value>
+  </data>
+  <data name="&gt;&gt;label8.Name" xml:space="preserve">
+    <value>label8</value>
+  </data>
+  <data name="&gt;&gt;label8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label8.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="txtExamBookletFeeResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 978</value>
+  </data>
+  <data name="txtExamBookletFeeResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 20</value>
+  </data>
+  <data name="txtExamBookletFeeResult.TabIndex" type="System.Int32, mscorlib">
+    <value>71</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFeeResult.Name" xml:space="preserve">
+    <value>txtExamBookletFeeResult</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFeeResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFeeResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtExamBookletFeeResult.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="txtCiscoLabFeeResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 943</value>
+  </data>
+  <data name="txtCiscoLabFeeResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 20</value>
+  </data>
+  <data name="txtCiscoLabFeeResult.TabIndex" type="System.Int32, mscorlib">
+    <value>72</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFeeResult.Name" xml:space="preserve">
+    <value>txtCiscoLabFeeResult</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFeeResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFeeResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtCiscoLabFeeResult.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="txtLaboratoryFeeResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 906</value>
+  </data>
+  <data name="txtLaboratoryFeeResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 20</value>
+  </data>
+  <data name="txtLaboratoryFeeResult.TabIndex" type="System.Int32, mscorlib">
+    <value>73</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFeeResult.Name" xml:space="preserve">
+    <value>txtLaboratoryFeeResult</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFeeResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFeeResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtLaboratoryFeeResult.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="txtTotalOtherSchoolFees.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 1012</value>
+  </data>
+  <data name="txtTotalOtherSchoolFees.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 20</value>
+  </data>
+  <data name="txtTotalOtherSchoolFees.TabIndex" type="System.Int32, mscorlib">
+    <value>74</value>
+  </data>
+  <data name="&gt;&gt;txtTotalOtherSchoolFees.Name" xml:space="preserve">
+    <value>txtTotalOtherSchoolFees</value>
+  </data>
+  <data name="&gt;&gt;txtTotalOtherSchoolFees.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalOtherSchoolFees.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalOtherSchoolFees.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="txtTotalTuitionResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>200, 808</value>
+  </data>
+  <data name="txtTotalTuitionResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>373, 20</value>
+  </data>
+  <data name="txtTotalTuitionResult.TabIndex" type="System.Int32, mscorlib">
+    <value>75</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionResult.Name" xml:space="preserve">
+    <value>txtTotalTuitionResult</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionResult.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="txtTotalMiscFeeResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>230, 840</value>
+  </data>
+  <data name="txtTotalMiscFeeResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>343, 20</value>
+  </data>
+  <data name="txtTotalMiscFeeResult.TabIndex" type="System.Int32, mscorlib">
+    <value>76</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFeeResult.Name" xml:space="preserve">
+    <value>txtTotalMiscFeeResult</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFeeResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFeeResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalMiscFeeResult.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="label9.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>601, 808</value>
+  </data>
+  <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>178, 20</value>
+  </data>
+  <data name="label9.TabIndex" type="System.Int32, mscorlib">
+    <value>77</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Total Number of Units:</value>
+  </data>
+  <data name="&gt;&gt;label9.Name" xml:space="preserve">
+    <value>label9</value>
+  </data>
+  <data name="&gt;&gt;label9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="label10.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>601, 842</value>
+  </data>
+  <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 20</value>
+  </data>
+  <data name="label10.TabIndex" type="System.Int32, mscorlib">
+    <value>78</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Total Tuition and Fees:</value>
+  </data>
+  <data name="&gt;&gt;label10.Name" xml:space="preserve">
+    <value>label10</value>
+  </data>
+  <data name="&gt;&gt;label10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label10.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="txtTotalUnitsResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>804, 810</value>
+  </data>
+  <data name="txtTotalUnitsResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>258, 20</value>
+  </data>
+  <data name="txtTotalUnitsResult.TabIndex" type="System.Int32, mscorlib">
+    <value>79</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnitsResult.Name" xml:space="preserve">
+    <value>txtTotalUnitsResult</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnitsResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnitsResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalUnitsResult.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="txtTotalTuitionAndFeeResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>804, 842</value>
+  </data>
+  <data name="txtTotalTuitionAndFeeResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>258, 20</value>
+  </data>
+  <data name="txtTotalTuitionAndFeeResult.TabIndex" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFeeResult.Name" xml:space="preserve">
+    <value>txtTotalTuitionAndFeeResult</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFeeResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFeeResult.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtTotalTuitionAndFeeResult.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>10, 20</value>
+  </data>
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1079, 1055</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 10.2pt</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 4, 3, 4</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>LESSON ACTIVITY</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
